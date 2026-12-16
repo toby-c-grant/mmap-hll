@@ -1,0 +1,5 @@
+# mmap-hll (toby-c-grant) local ignores
+node_modules/
+dist/
+.env.*.local
+tmp/
